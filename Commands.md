@@ -29,7 +29,7 @@ Aliases: `p`<br>
 `play tictactoe <@opponent>` - Fight someone in a game of tictactoe!<br>
 Aliases: `p ttt` `p nac` `p noughtsandcrosses` `p xo` `p xando`
 
-## Misc.
+## Miscellaneous
 
 `roll [max]` - Roll a number between zero and [max] (_Default: 6_)<br>
 `sus [@mention]` - Check how suspicious you or your pals are. (Leaving @mention empty will make the meter calculate yourself.
