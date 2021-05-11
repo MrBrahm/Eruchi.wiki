@@ -29,6 +29,10 @@ Aliases: `p`<br>
 `play tictactoe <@opponent>` - Fight someone in a game of tictactoe!<br>
 Aliases: `p ttt` `p nac` `p noughtsandcrosses` `p xo` `p xando`
 
+## Sauce Roulette
+
+`sr` - Roll for a sauce.
+
 ## Miscellaneous
 
 `roll [max]` - Roll a number between zero and [max] (_Default: 6_)<br>
